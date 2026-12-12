@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Offline — SkillBridge Assessment Shell</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, sans-serif;
+        background: #f8fafc;
+        color: #0f172a;
+        display: flex;
+        min-height: 100vh;
+        align-items: center;
+        justify-content: center;
+        padding: 1.5rem;
+      }
+      .card {
+        max-width: 28rem;
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 1rem;
+        padding: 1.5rem;
+        box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+      }
+      h1 {
+        font-size: 1.25rem;
+        margin: 0 0 0.5rem 0;
+      }
+      p {
+        font-size: 0.925rem;
+        line-height: 1.5;
+        color: #475569;
+        margin: 0 0 1rem 0;
+      }
+      button {
+        background: #0284c7;
+        color: #ffffff;
+        border: 0;
+        border-radius: 0.625rem;
+        padding: 0.65rem 1.1rem;
+        font-size: 0.9rem;
+        font-weight: 600;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <h1>You are currently offline</h1>
+      <p>
+        This fallback screen contains no cached worker, assessment, or API data.
+        Return to the app shell to unlock downloaded offline packages with your local passphrase,
+        or retry once connectivity resumes.
+      </p>
+      <button type="button" onclick="window.location.href='/'">Open App Shell</button>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+dist/
+
+# Secrets and local data
+.env
+*.log
+uploads/
+demo_media/
+*.mp4
+*.mov
+*.webm
+*.3gp
+*.heic
+.DS_Store
+.idea/
+.vscode/
+
+# Playwright artifacts (never commit browser binaries or test reports)
+playwright-report/
+test-results/
+blob-report/
+playwright/.cache/

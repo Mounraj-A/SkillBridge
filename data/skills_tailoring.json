@@ -1,0 +1,234 @@
+{
+  "metadata": {
+    "trade": "Tailoring",
+    "status": "ILLUSTRATIVE",
+    "note": "ILLUSTRATIVE tailoring skill taxonomy for SkillBridge AI development and testing. Not official NSQF/NQR data.",
+    "version": "1.0.0"
+  },
+  "skills": [
+    {
+      "name": "Fabric measurement",
+      "category": "Preparation & Cutting",
+      "synonyms_en": [
+        "measure fabric",
+        "fabric measurement",
+        "taking body measurements",
+        "measuring tape",
+        "take measurements",
+        "cloth measurement"
+      ],
+      "synonyms_ta": [
+        "துணி அளவீடு",
+        "அளவெடுத்தல்",
+        "அளவு எடுப்பேன்",
+        "அளவு எடுத்து",
+        "உடல் அளவு",
+        "டேப் அளவு"
+      ]
+    },
+    {
+      "name": "Pattern drafting",
+      "category": "Preparation & Cutting",
+      "synonyms_en": [
+        "pattern drafting",
+        "draft patterns",
+        "mark patterns",
+        "marking chalk",
+        "chalk marking",
+        "garment layout",
+        "template marking"
+      ],
+      "synonyms_ta": [
+        "மாதிரி வரைதல்",
+        "பேட்டர்ன் வரைவது",
+        "துணியில் வரைந்து",
+        "மார்க்கிங் போடுவது"
+      ]
+    },
+    {
+      "name": "Fabric cutting",
+      "category": "Preparation & Cutting",
+      "synonyms_en": [
+        "fabric cutting",
+        "cut cloth",
+        "cutting fabric",
+        "shears",
+        "tailoring scissors",
+        "cut blouse pieces"
+      ],
+      "synonyms_ta": [
+        "துணி வெட்டுதல்",
+        "துணி வெட்டுவேன்",
+        "துணி வெட்டி",
+        "கத்தரிக்கோல்",
+        "பிளவுஸ் வெட்டுவது"
+      ]
+    },
+    {
+      "name": "Basic stitching",
+      "category": "Garment Construction",
+      "synonyms_en": [
+        "basic stitching",
+        "straight stitch",
+        "stitching garments",
+        "sew seams",
+        "blouse stitching",
+        "stitch blouses",
+        "salwar stitching",
+        "stitch clothes"
+      ],
+      "synonyms_ta": [
+        "தையல்",
+        "தைப்பேன்",
+        "பிளவுஸ் தைப்பது",
+        "சுடிதார் தைப்பது",
+        "நேர் தையல்",
+        "துணி தைத்தல்"
+      ]
+    },
+    {
+      "name": "Garment alteration and fitting",
+      "category": "Garment Construction",
+      "synonyms_en": [
+        "alteration",
+        "garment fitting",
+        "resize clothes",
+        "dart adjustment",
+        "sleeve fitting"
+      ],
+      "synonyms_ta": [
+        "அளவு சரிசெய்தல்",
+        "ஆடை திருத்தம்",
+        "ஃபிட்டிங் செய்வது",
+        "கை அளவு சரி செய்தல்"
+      ]
+    },
+    {
+      "name": "Sewing machine operation",
+      "category": "Machine Skills",
+      "synonyms_en": [
+        "operate sewing machine",
+        "operate a sewing machine",
+        "sewing machine operation",
+        "threading the machine",
+        "bobbin winding",
+        "pedal control",
+        "foot pedal"
+      ],
+      "synonyms_ta": [
+        "தையல் இயந்திரம் இயக்குதல்",
+        "மெஷின் ஓட்டுவேன்",
+        "தையல் மெஷின் இயக்க",
+        "நூல் கோர்த்தல்",
+        "பாபின் சுற்றுவது"
+      ]
+    },
+    {
+      "name": "Overlocking and seam finishing",
+      "category": "Finishing",
+      "synonyms_en": [
+        "overlock",
+        "overlocking",
+        "seam finishing",
+        "interlock",
+        "zig zag stitch"
+      ],
+      "synonyms_ta": [
+        "ஓவர்லாக்",
+        "ஓவர்லாக் போடுவது",
+        "ஓரத்தையல்",
+        "விளிம்பு தைத்தல்"
+      ]
+    },
+    {
+      "name": "Buttonhole and fastener attachment",
+      "category": "Finishing",
+      "synonyms_en": [
+        "buttonhole",
+        "attach buttons",
+        "attaching buttons",
+        "zipper attachment",
+        "zippers",
+        "hook and eye",
+        "fastener"
+      ],
+      "synonyms_ta": [
+        "பொத்தான் தைத்தல்",
+        "காஜா போடுவது",
+        "ஜிப் தைப்பது",
+        "ஹூக் தைத்தல்"
+      ]
+    },
+    {
+      "name": "Hand embroidery and hemming",
+      "category": "Finishing",
+      "synonyms_en": [
+        "hemming",
+        "hand stitching",
+        "hand embroidery",
+        "piping",
+        "tassel work"
+      ],
+      "synonyms_ta": [
+        "ஹெம்மிங்",
+        "கை தையல்",
+        "எம்பிராய்டரி",
+        "பைப்பிங் வைப்பது"
+      ]
+    },
+    {
+      "name": "Ironing and pressing",
+      "category": "Finishing",
+      "synonyms_en": [
+        "ironing",
+        "steam pressing",
+        "press garments",
+        "folding finished garments"
+      ],
+      "synonyms_ta": [
+        "இஸ்திரி போடுதல்",
+        "அயர்ன் செய்வது",
+        "துணி மடித்தல்"
+      ]
+    },
+    {
+      "name": "Sewing machine maintenance",
+      "category": "Equipment Maintenance",
+      "synonyms_en": [
+        "machine maintenance",
+        "oil the machine",
+        "oil the sewing machine",
+        "oiling sewing machine",
+        "needle replacement",
+        "replace needles",
+        "replace bent needles",
+        "tension adjustment",
+        "clean lint"
+      ],
+      "synonyms_ta": [
+        "மெஷின் பராமரிப்பு",
+        "இயந்திரத்திற்கு எண்ணெய் இடுதல்",
+        "ஊசி மாற்றுவது",
+        "நூல் டென்ஷன் சரி செய்தல்"
+      ]
+    },
+    {
+      "name": "Workplace safety",
+      "category": "Health & Safety",
+      "synonyms_en": [
+        "workplace safety",
+        "finger guard",
+        "needle safety",
+        "electrical safety",
+        "first aid",
+        "safe posture"
+      ],
+      "synonyms_ta": [
+        "பணியிட பாதுகாப்பு",
+        "பாதுகாப்பு விதிகள்",
+        "கை பாதுகாப்பு",
+        "மின்சார பாதுகாப்பு"
+      ]
+    }
+  ]
+}

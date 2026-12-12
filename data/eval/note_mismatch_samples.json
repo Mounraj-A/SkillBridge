@@ -1,0 +1,149 @@
+{
+  "description": "Tiny ILLUSTRATIVE sanity-check fixture (18 samples) for NOTE_SCORE_MISMATCH lexicon precision/recall; NOT a statistical benchmark.",
+  "samples": [
+    {
+      "id": "en-1",
+      "language": "en",
+      "text": "Clean stitch line and accurate seam allowance throughout.",
+      "score": 1,
+      "required_level": 3,
+      "expected_mismatch": true
+    },
+    {
+      "id": "en-2",
+      "language": "en",
+      "text": "Loose threads, crooked seam, and unsafe scissors placement.",
+      "score": 5,
+      "required_level": 3,
+      "expected_mismatch": true
+    },
+    {
+      "id": "en-3",
+      "language": "en",
+      "text": "Work was not accurate and stitching looked uneven throughout.",
+      "score": 1,
+      "required_level": 3,
+      "expected_mismatch": false
+    },
+    {
+      "id": "en-4",
+      "language": "en",
+      "text": "Candidate was not sloppy and had no broken stitches at all.",
+      "score": 5,
+      "required_level": 3,
+      "expected_mismatch": false
+    },
+    {
+      "id": "en-5",
+      "language": "en",
+      "text": "Clean hem finish and secure backstitching without issues.",
+      "score": 5,
+      "required_level": 3,
+      "expected_mismatch": false
+    },
+    {
+      "id": "en-6",
+      "language": "en",
+      "text": "Poor tension control caused frayed fabric edges.",
+      "score": 1,
+      "required_level": 3,
+      "expected_mismatch": false
+    },
+    {
+      "id": "en-7",
+      "language": "en",
+      "text": "Clean alignment overall but slightly loose tension at the end.",
+      "score": 1,
+      "required_level": 3,
+      "expected_mismatch": false
+    },
+    {
+      "id": "en-8",
+      "language": "en",
+      "text": "Good work.",
+      "score": 1,
+      "required_level": 3,
+      "expected_mismatch": false
+    },
+    {
+      "id": "en-9",
+      "language": "en",
+      "text": "Never properly balanced pedal speed while sewing thick cotton.",
+      "score": 5,
+      "required_level": 3,
+      "expected_mismatch": true
+    },
+    {
+      "id": "ta-1",
+      "language": "ta",
+      "text": "தையல் நேர்த்தியாக மற்றும் பாதுகாப்பாக உள்ளது.",
+      "score": 1,
+      "required_level": 3,
+      "expected_mismatch": true
+    },
+    {
+      "id": "ta-2",
+      "language": "ta",
+      "text": "தையல் சீரற்ற மற்றும் மோசமாக உள்ளது.",
+      "score": 5,
+      "required_level": 3,
+      "expected_mismatch": true
+    },
+    {
+      "id": "ta-3",
+      "language": "ta",
+      "text": "அளவீடு சரியாக இல்லை மற்றும் தவறாக உள்ளது.",
+      "score": 1,
+      "required_level": 3,
+      "expected_mismatch": false
+    },
+    {
+      "id": "ta-4",
+      "language": "ta",
+      "text": "வேலை தவறாக இல்லை, மிகத் துல்லியமாக உள்ளது.",
+      "score": 5,
+      "required_level": 3,
+      "expected_mismatch": false
+    },
+    {
+      "id": "ta-5",
+      "language": "ta",
+      "text": "துல்லியமாக மற்றும் சுத்தமாக செய்துள்ளார்.",
+      "score": 5,
+      "required_level": 3,
+      "expected_mismatch": false
+    },
+    {
+      "id": "ta-6",
+      "language": "ta",
+      "text": "நூல் தளர்வாக மற்றும் பாதுகாப்பற்ற நிலையில் இருந்தது.",
+      "score": 1,
+      "required_level": 3,
+      "expected_mismatch": false
+    },
+    {
+      "id": "ta-7",
+      "language": "ta",
+      "text": "அளவீடு சரியில்லை என்று குறிக்கப்பட்டது.",
+      "score": 5,
+      "required_level": 3,
+      "expected_mismatch": true
+    },
+    {
+      "id": "ta-8",
+      "language": "ta",
+      "text": "நன்றாக இல்லை",
+      "score": 5,
+      "required_level": 3,
+      "expected_mismatch": false
+    },
+    {
+      "id": "ta-9",
+      "language": "ta",
+      "text": "நேர்த்தியாக இருந்தாலும் ஓரளவு குறைவாக உள்ளது.",
+      "score": 1,
+      "required_level": 3,
+      "expected_mismatch": false
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "code": "QP-ILLUSTRATIVE-001",
+  "title": "Tailoring & Garment Stitching (ILLUSTRATIVE)",
+  "nsqf_level": null,
+  "sector": "Apparel & Tailoring (ILLUSTRATIVE)",
+  "is_illustrative": true,
+  "version": "1.0",
+  "packs": [
+    {
+      "qp_code": "QP-ILLUSTRATIVE-001",
+      "title": "Self-Employed Tailor & Garment Maker Pack (ILLUSTRATIVE)",
+      "description": "ILLUSTRATIVE qualification pack for RPL prototype evaluation only. Not an official NQR/NSQF qualification."
+    }
+  ],
+  "nos": [
+    {
+      "nos_code": "NOS-ILLUSTRATIVE-01",
+      "qp_code": "QP-ILLUSTRATIVE-001",
+      "title": "Fabric measurement (ILLUSTRATIVE)",
+      "description": "Take body and garment measurements and mark fabric layout accurately.",
+      "sort_order": 1,
+      "criteria": [
+        {
+          "criterion_code": "PC-MEAS-01",
+          "description": "Measure fabric length, width, and body dimensions accurately using measuring tape.",
+          "scoring_type": "NUMERIC",
+          "max_score": 5,
+          "required_level": 2,
+          "mandatory": true,
+          "safety_critical": false,
+          "allowed_outcomes": null,
+          "sort_order": 1,
+          "rubric": {
+            "title": "Body & Fabric Measurement Rubric (ILLUSTRATIVE)",
+            "levels": [
+              {
+                "label": "Minimal",
+                "score_value": 1,
+                "description": "Incorrect zero-mark alignment or missing key garment points."
+              },
+              {
+                "label": "Standard",
+                "score_value": 3,
+                "description": "Records chest, waist, sleeve, and fabric dimensions within tolerance."
+              },
+              {
+                "label": "Advanced",
+                "score_value": 5,
+                "description": "Measures accurately and accounts for shrinkage and seam allowance."
+              }
+            ]
+          }
+        },
+        {
+          "criterion_code": "PC-MEAS-02",
+          "description": "Draft garment pattern markings with tailor chalk while minimizing fabric waste.",
+          "scoring_type": "NUMERIC",
+          "max_score": 5,
+          "required_level": 2,
+          "mandatory": false,
+          "safety_critical": false,
+          "allowed_outcomes": null,
+          "sort_order": 2,
+          "rubric": {
+            "title": "Pattern Marking Rubric (ILLUSTRATIVE)",
+            "levels": [
+              {
+                "label": "Basic",
+                "score_value": 2,
+                "description": "Marks primary outline clearly with standard seam margin."
+              },
+              {
+                "label": "Proficient",
+                "score_value": 5,
+                "description": "Optimizes grainline and cutting layout to minimize waste."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nos_code": "NOS-ILLUSTRATIVE-02",
+      "qp_code": "QP-ILLUSTRATIVE-001",
+      "title": "Basic stitching (ILLUSTRATIVE)",
+      "description": "Cut, seam, hem, and assemble garments with consistent stitch tension.",
+      "sort_order": 2,
+      "criteria": [
+        {
+          "criterion_code": "PC-STITCH-01",
+          "description": "Perform straight seam stitching, blouse assembly, and even hemming with uniform stitch tension.",
+          "scoring_type": "NUMERIC",
+          "max_score": 5,
+          "required_level": 3,
+          "mandatory": true,
+          "safety_critical": false,
+          "allowed_outcomes": null,
+          "sort_order": 1,
+          "rubric": {
+            "title": "Garment Stitching Quality Rubric (ILLUSTRATIVE)",
+            "levels": [
+              {
+                "label": "Developing",
+                "score_value": 1,
+                "description": "Uneven seam allowance or loose tension loops."
+              },
+              {
+                "label": "Competent",
+                "score_value": 3,
+                "description": "Consistent seam line, secure backstitching, clean hem finish."
+              },
+              {
+                "label": "Master",
+                "score_value": 5,
+                "description": "Uniform topstitching, matched panels, and clean pressing."
+              }
+            ]
+          }
+        },
+        {
+          "criterion_code": "PC-STITCH-02",
+          "description": "Apply overlock seam finishing and attach zippers, hooks, or buttons securely.",
+          "scoring_type": "CATEGORICAL",
+          "max_score": null,
+          "required_level": null,
+          "mandatory": false,
+          "safety_critical": false,
+          "allowed_outcomes": ["EXCEEDS_STANDARD", "MEETS_STANDARD", "NEEDS_IMPROVEMENT"],
+          "sort_order": 2,
+          "rubric": {
+            "title": "Finishing & Fasteners Rubric (ILLUSTRATIVE)",
+            "levels": [
+              {
+                "label": "Meets Standard",
+                "outcome_value": "MEETS_STANDARD",
+                "description": "Overlock edges prevent fraying and fasteners hold under normal pull."
+              },
+              {
+                "label": "Needs Improvement",
+                "outcome_value": "NEEDS_IMPROVEMENT",
+                "description": "Skipped overlock stitches or misaligned closure."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nos_code": "NOS-ILLUSTRATIVE-03",
+      "qp_code": "QP-ILLUSTRATIVE-001",
+      "title": "Machine operation (ILLUSTRATIVE)",
+      "description": "Set up, thread, calibrate tension, and operate industrial or domestic sewing machines.",
+      "sort_order": 3,
+      "criteria": [
+        {
+          "criterion_code": "PC-OPER-01",
+          "description": "Thread lockstitch and overlock sewing machines, wind bobbins, and adjust stitch length and tension.",
+          "scoring_type": "NUMERIC",
+          "max_score": 5,
+          "required_level": 3,
+          "mandatory": true,
+          "safety_critical": false,
+          "allowed_outcomes": null,
+          "sort_order": 1,
+          "rubric": {
+            "title": "Sewing Machine Setup & Operation Rubric (ILLUSTRATIVE)",
+            "levels": [
+              {
+                "label": "Assisted",
+                "score_value": 1,
+                "description": "Requires guidance to thread bobbin case or balance tension."
+              },
+              {
+                "label": "Independent",
+                "score_value": 3,
+                "description": "Correctly sets thread path, needle size, and pedal speed control."
+              },
+              {
+                "label": "Proficient",
+                "score_value": 5,
+                "description": "Adapts tension rapidly across cotton, silk, and heavy fabrics."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nos_code": "NOS-ILLUSTRATIVE-04",
+      "qp_code": "QP-ILLUSTRATIVE-001",
+      "title": "Machine maintenance (ILLUSTRATIVE)",
+      "description": "Clean lint, oil moving parts, replace needles, and troubleshoot thread breakage.",
+      "sort_order": 4,
+      "criteria": [
+        {
+          "criterion_code": "PC-MAINT-01",
+          "description": "Clean bobbin hook assembly, apply sewing machine oil safely, and replace bent needles.",
+          "scoring_type": "NUMERIC",
+          "max_score": 5,
+          "required_level": 3,
+          "mandatory": false,
+          "safety_critical": false,
+          "allowed_outcomes": null,
+          "sort_order": 1,
+          "rubric": {
+            "title": "Preventive Machine Maintenance Rubric (ILLUSTRATIVE)",
+            "levels": [
+              {
+                "label": "Basic",
+                "score_value": 1,
+                "description": "Brushes surface lint only without checking hook race or needle orientation."
+              },
+              {
+                "label": "Competent",
+                "score_value": 3,
+                "description": "Cleans bobbin race, lubricates designated oil points, and fits needle flat-side correctly."
+              },
+              {
+                "label": "Expert",
+                "score_value": 5,
+                "description": "Diagnoses timing/tension issues and performs full preventative care."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nos_code": "NOS-ILLUSTRATIVE-05",
+      "qp_code": "QP-ILLUSTRATIVE-001",
+      "title": "Workplace safety (ILLUSTRATIVE)",
+      "description": "Maintain electrical, mechanical, ergonomic, and cutting-tool safety at the tailoring workstation.",
+      "sort_order": 5,
+      "criteria": [
+        {
+          "criterion_code": "PC-SAFE-01",
+          "description": "Verify needle guard, unplug power before maintenance, store tailoring shears safely, and keep floor clear.",
+          "scoring_type": "PASS_FAIL",
+          "max_score": null,
+          "required_level": null,
+          "mandatory": true,
+          "safety_critical": true,
+          "allowed_outcomes": ["PASS", "FAIL"],
+          "sort_order": 1,
+          "rubric": {
+            "title": "Workstation Safety Verification (ILLUSTRATIVE)",
+            "levels": [
+              {
+                "label": "Pass",
+                "outcome_value": "PASS",
+                "description": "Power isolated before needle/maintenance work, guards intact, safe tool handling."
+              },
+              {
+                "label": "Fail",
+                "outcome_value": "FAIL",
+                "description": "Works on needle/belt while powered or leaves unsafe sharp tools exposed."
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

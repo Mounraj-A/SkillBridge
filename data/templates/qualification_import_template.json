@@ -1,0 +1,84 @@
+{
+  "code": "QP-ILLUSTRATIVE-TEMPLATE-001",
+  "title": "Sample Qualification Title (ILLUSTRATIVE TEMPLATE)",
+  "nsqf_level": null,
+  "sector": "Apparel & Tailoring (ILLUSTRATIVE)",
+  "is_illustrative": true,
+  "version": "1.0",
+  "packs": [
+    {
+      "qp_code": "QP-PACK-ILLUSTRATIVE-01",
+      "title": "Sample Qualification Pack (ILLUSTRATIVE)",
+      "description": "Replace with approved Qualification Pack metadata."
+    }
+  ],
+  "nos": [
+    {
+      "nos_code": "NOS-ILLUSTRATIVE-01",
+      "qp_code": "QP-PACK-ILLUSTRATIVE-01",
+      "title": "Sample NOS Title (ILLUSTRATIVE)",
+      "description": "Describe the occupational standard scope.",
+      "sort_order": 1,
+      "criteria": [
+        {
+          "criterion_code": "PC-01",
+          "description": "Measure fabric length accurately using standard measuring tape.",
+          "scoring_type": "NUMERIC",
+          "max_score": 5,
+          "required_level": 3,
+          "mandatory": true,
+          "safety_critical": false,
+          "allowed_outcomes": null,
+          "sort_order": 1,
+          "rubric": {
+            "title": "Measurement Accuracy Rubric (ILLUSTRATIVE)",
+            "notes": "Assessor observes physical measurement demonstration.",
+            "levels": [
+              {
+                "label": "Not Demonstrated",
+                "score_value": 1,
+                "description": "Unable to read tape markings or record consistent dimensions."
+              },
+              {
+                "label": "Competent",
+                "score_value": 3,
+                "description": "Measures fabric accurately within acceptable tolerance."
+              },
+              {
+                "label": "Proficient",
+                "score_value": 5,
+                "description": "Measures accurately and verifies seam allowances consistently."
+              }
+            ]
+          }
+        },
+        {
+          "criterion_code": "PC-02",
+          "description": "Follow needle-guard and electrical isolation checks before operating sewing machine.",
+          "scoring_type": "PASS_FAIL",
+          "max_score": null,
+          "required_level": null,
+          "mandatory": true,
+          "safety_critical": true,
+          "allowed_outcomes": ["PASS", "FAIL"],
+          "sort_order": 2,
+          "rubric": {
+            "title": "Machine Safety Checklist (ILLUSTRATIVE)",
+            "levels": [
+              {
+                "label": "Pass",
+                "outcome_value": "PASS",
+                "description": "Performs all pre-operation safety checks without prompting."
+              },
+              {
+                "label": "Fail",
+                "outcome_value": "FAIL",
+                "description": "Misses needle guard, power switch, or workspace safety check."
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

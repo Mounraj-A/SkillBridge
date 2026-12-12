@@ -1,0 +1,177 @@
+{
+  "metadata": {
+    "status": "ILLUSTRATIVE",
+    "note": "ILLUSTRATIVE evaluation fixture with QP-ILLUSTRATIVE-001 (tailoring) plus a test-only distractor QP-ILLUSTRATIVE-ELEC-001 (electrical helper). Do NOT seed distractor into dev DB."
+  },
+  "distractor_qualifications": [
+    {
+      "code": "QP-ILLUSTRATIVE-ELEC-001",
+      "title": "Assistant Electrician Helper (ILLUSTRATIVE DISTRACTOR)",
+      "sector": "Power & Electrical (ILLUSTRATIVE)",
+      "is_illustrative": true,
+      "nos": [
+        {
+          "nos_code": "NOS-ELEC-ILL-01",
+          "title": "Domestic wiring & conduit layout (ILLUSTRATIVE)",
+          "criteria": [
+            {
+              "criterion_code": "PC-ELEC-01",
+              "description": "Route PVC conduits, pull insulated copper cables, and terminate domestic lighting and socket circuits."
+            }
+          ]
+        },
+        {
+          "nos_code": "NOS-ELEC-ILL-02",
+          "title": "Electrical testing & continuity checks (ILLUSTRATIVE)",
+          "criteria": [
+            {
+              "criterion_code": "PC-ELEC-02",
+              "description": "Measure AC voltage, resistance, and circuit continuity using digital multimeter and clamp meter."
+            }
+          ]
+        },
+        {
+          "nos_code": "NOS-ELEC-ILL-03",
+          "title": "Switchgear & distribution board maintenance (ILLUSTRATIVE)",
+          "criteria": [
+            {
+              "criterion_code": "PC-ELEC-03",
+              "description": "Inspect MCB breakers, tighten busbar terminals, and replace damaged modular switches."
+            }
+          ]
+        },
+        {
+          "nos_code": "NOS-ELEC-ILL-04",
+          "title": "Electrical isolation & earthing safety (ILLUSTRATIVE)",
+          "criteria": [
+            {
+              "criterion_code": "PC-ELEC-04",
+              "description": "Isolate mains supply with lockout tags, verify earthing continuity, and wear insulated PPE gloves."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "samples": [
+    {
+      "id": "tailor_full_01",
+      "trade": "Tailoring",
+      "skills": [
+        "Fabric measurement",
+        "Basic stitching",
+        "Sewing machine operation",
+        "Machine maintenance",
+        "Workplace safety"
+      ],
+      "expected_code": "QP-ILLUSTRATIVE-001",
+      "allowed_bands": ["STRONG"]
+    },
+    {
+      "id": "tailor_full_02",
+      "trade": "Garment Maker",
+      "skills": [
+        "Taking body measurements",
+        "Blouse stitching",
+        "Thread tension adjustment",
+        "Cleaning and oiling sewing machine"
+      ],
+      "expected_code": "QP-ILLUSTRATIVE-001",
+      "allowed_bands": ["STRONG", "PARTIAL"]
+    },
+    {
+      "id": "tailor_partial_01",
+      "trade": "Tailor",
+      "skills": ["Fabric measurement", "Basic stitching"],
+      "expected_code": "QP-ILLUSTRATIVE-001",
+      "allowed_bands": ["PARTIAL"]
+    },
+    {
+      "id": "tailor_partial_02",
+      "trade": "Sewing Operator",
+      "skills": ["Lockstitch machine operation", "Bobbin winding"],
+      "expected_code": "QP-ILLUSTRATIVE-001",
+      "allowed_bands": ["PARTIAL"]
+    },
+    {
+      "id": "tailor_partial_03",
+      "trade": "Stitching Helper",
+      "skills": ["Pattern marking with chalk", "Overlock seam finishing"],
+      "expected_code": "QP-ILLUSTRATIVE-001",
+      "allowed_bands": ["PARTIAL"]
+    },
+    {
+      "id": "tailor_partial_04",
+      "trade": "Apparel Finishing",
+      "skills": ["Hemming garments", "Zipper and button attachment"],
+      "expected_code": "QP-ILLUSTRATIVE-001",
+      "allowed_bands": ["PARTIAL"]
+    },
+    {
+      "id": "tailor_maint_01",
+      "trade": "Machine Assistant",
+      "skills": ["Sewing needle replacement", "Bobbin case cleaning and oiling"],
+      "expected_code": "QP-ILLUSTRATIVE-001",
+      "allowed_bands": ["PARTIAL"]
+    },
+    {
+      "id": "elec_full_01",
+      "trade": "Electrician Helper",
+      "skills": [
+        "PVC conduit wiring",
+        "Digital multimeter voltage testing",
+        "MCB breaker inspection",
+        "Electrical lockout safety"
+      ],
+      "expected_code": "QP-ILLUSTRATIVE-ELEC-001",
+      "allowed_bands": ["STRONG", "PARTIAL"]
+    },
+    {
+      "id": "elec_full_02",
+      "trade": "Wireman",
+      "skills": [
+        "Domestic copper cable termination",
+        "Continuity testing with multimeter",
+        "Distribution board maintenance",
+        "Earthing and insulated PPE safety"
+      ],
+      "expected_code": "QP-ILLUSTRATIVE-ELEC-001",
+      "allowed_bands": ["STRONG"]
+    },
+    {
+      "id": "elec_partial_01",
+      "trade": "Electrical Assistant",
+      "skills": ["Conduit installation", "Switch and socket wiring"],
+      "expected_code": "QP-ILLUSTRATIVE-ELEC-001",
+      "allowed_bands": ["PARTIAL"]
+    },
+    {
+      "id": "unrelated_plumbing_01",
+      "trade": "Plumbing",
+      "skills": ["Pipe fitting", "PVC plumbing repair", "Thread sealing"],
+      "expected_code": null,
+      "allowed_bands": ["WEAK"]
+    },
+    {
+      "id": "unrelated_driving_01",
+      "trade": "Transport",
+      "skills": ["Heavy truck driving", "Route navigation", "Cargo strapping"],
+      "expected_code": null,
+      "allowed_bands": ["WEAK"]
+    },
+    {
+      "id": "unrelated_masonry_01",
+      "trade": "Construction",
+      "skills": ["Bricklaying", "Cement mortar mixing", "Wall plastering"],
+      "expected_code": null,
+      "allowed_bands": ["WEAK"]
+    },
+    {
+      "id": "unrelated_carpentry_01",
+      "trade": "Carpentry",
+      "skills": ["Timber sawing", "Wood joint mortising", "Plywood laminating"],
+      "expected_code": null,
+      "allowed_bands": ["WEAK"]
+    }
+  ]
+}

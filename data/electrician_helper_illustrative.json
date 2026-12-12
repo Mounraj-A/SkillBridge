@@ -1,0 +1,271 @@
+{
+  "pack_schema_version": "1.0",
+  "trade": "electrician_helper",
+  "qualification": {
+    "code": "QP-ELEC-HELPER-ILLUST-001",
+    "title": "Electrician Helper (ILLUSTRATIVE)",
+    "nsqf_level": null,
+    "sector": "Electrical & Power (ILLUSTRATIVE)",
+    "is_illustrative": true,
+    "version": "1.0-illustrative",
+    "full_programme_hours": 80,
+    "packs": [
+      {
+        "qp_code": "QP-ELEC-ILLUST-01",
+        "title": "Domestic Electrician Helper Pack (ILLUSTRATIVE)",
+        "description": "Sample illustrative bundle for end-to-end verification of P26 trade pack import only; not an official NSQF qualification."
+      }
+    ],
+    "nos": [
+      {
+        "nos_code": "NOS-ELEC-01-ILLUST",
+        "qp_code": "QP-ELEC-ILLUST-01",
+        "title": "Electrical safety, isolation, and voltage verification (ILLUSTRATIVE)",
+        "description": "Safe isolation and personal protection checks prior to low-voltage work.",
+        "sort_order": 1,
+        "criteria": [
+          {
+            "criterion_code": "PC-ELEC-01",
+            "description": "Isolates mains circuit breaker, locks out/tags out supply, and confirms zero voltage with a multimeter or voltage tester.",
+            "scoring_type": "NUMERIC",
+            "max_score": 5,
+            "required_level": 4,
+            "mandatory": true,
+            "safety_critical": true,
+            "sort_order": 1,
+            "rubric": {
+              "title": "Safe isolation rubric (ILLUSTRATIVE)",
+              "levels": [
+                {
+                  "label": "Unsafe / Not shown",
+                  "score_value": 1,
+                  "description": "Touches conductors without switching off MCB or verifying dead circuit."
+                },
+                {
+                  "label": "Partial isolation",
+                  "score_value": 2,
+                  "description": "Switches off MCB but skips lockout notice or tester verification."
+                },
+                {
+                  "label": "Basic isolation",
+                  "score_value": 4,
+                  "description": "Isolates breaker cleanly and tests dead across phase and neutral."
+                },
+                {
+                  "label": "Thorough isolation",
+                  "score_value": 5,
+                  "description": "Follows prove-test-prove sequence, labels breaker, and secures tools."
+                }
+              ]
+            }
+          },
+          {
+            "criterion_code": "PC-ELEC-02",
+            "description": "Wears dry insulated gloves and non-conductive footwear during live inspection.",
+            "scoring_type": "PASS_FAIL",
+            "mandatory": true,
+            "safety_critical": true,
+            "sort_order": 2
+          }
+        ]
+      },
+      {
+        "nos_code": "NOS-ELEC-02-ILLUST",
+        "qp_code": "QP-ELEC-ILLUST-01",
+        "title": "Low-voltage cable termination and switchboard neatness (ILLUSTRATIVE)",
+        "description": "Cable preparation, crimping, and MCB busbar dressing.",
+        "sort_order": 2,
+        "criteria": [
+          {
+            "criterion_code": "PC-ELEC-03",
+            "description": "Strips PVC insulation cleanly without nicking copper strands and crimps lugs tightly into terminal blocks.",
+            "scoring_type": "NUMERIC",
+            "max_score": 5,
+            "required_level": 3,
+            "mandatory": true,
+            "safety_critical": false,
+            "sort_order": 1,
+            "rubric": {
+              "title": "Cable termination rubric (ILLUSTRATIVE)",
+              "levels": [
+                {
+                  "label": "Loose / Nicked",
+                  "score_value": 1,
+                  "description": "Strands cut or bare copper exposed outside terminal."
+                },
+                {
+                  "label": "Acceptable termination",
+                  "score_value": 3,
+                  "description": "Intact copper strands seated cleanly with tug check."
+                },
+                {
+                  "label": "Clean termination",
+                  "score_value": 5,
+                  "description": "Proper ferrule/lug crimp, colour coding, and tidy strain relief."
+                }
+              ]
+            }
+          },
+          {
+            "criterion_code": "PC-ELEC-04",
+            "description": "Marks switchboard conduit runs neatly and checks continuity before powering on.",
+            "scoring_type": "CATEGORICAL",
+            "allowed_outcomes": ["UNSATISFACTORY", "DEVELOPING", "COMPETENT"],
+            "mandatory": false,
+            "safety_critical": false,
+            "sort_order": 2
+          }
+        ]
+      }
+    ]
+  },
+  "skill_taxonomy": {
+    "metadata": {
+      "trade": "electrician_helper",
+      "version": "1.0-illustrative",
+      "note": "ILLUSTRATIVE electrician-helper taxonomy for software demonstration only. Tamil synonyms marked NEEDS NATIVE REVIEW."
+    },
+    "skills": [
+      {
+        "name": "Safe electrical isolation",
+        "category": "safety",
+        "synonyms_en": [
+          "mains isolation",
+          "mcb off",
+          "lockout tagout",
+          "turn off main breaker",
+          "voltage tester check"
+        ],
+        "synonyms_ta": [
+          "மெயின் சுவிட்ச் ஆஃப்",
+          "மின்சாரம் துண்டித்தல்"
+        ]
+      },
+      {
+        "name": "Insulated PPE usage",
+        "category": "safety",
+        "synonyms_en": [
+          "insulated gloves",
+          "rubber gloves",
+          "safety shoes",
+          "insulated pliers"
+        ],
+        "synonyms_ta": [
+          "ரப்பர் கையுறை",
+          "பாதுகாப்பு காலணி"
+        ]
+      },
+      {
+        "name": "Cable stripping & crimping",
+        "category": "wiring",
+        "synonyms_en": [
+          "wire stripping",
+          "strip cable",
+          "lug crimping",
+          "terminal connection",
+          "wire joining"
+        ],
+        "synonyms_ta": [
+          "ஒயர் உரித்தல்",
+          "ஒயர் இணைத்தல்"
+        ]
+      },
+      {
+        "name": "Switchboard & MCB wiring",
+        "category": "installation",
+        "synonyms_en": [
+          "switchboard wiring",
+          "mcb board",
+          "distribution box",
+          "house wiring",
+          "conduit wiring"
+        ],
+        "synonyms_ta": [
+          "சுவிட்ச் போர்டு வயரிங்",
+          "வீட்டு வயரிங்"
+        ]
+      },
+      {
+        "name": "Multimeter continuity check",
+        "category": "testing",
+        "synonyms_en": [
+          "multimeter",
+          "continuity test",
+          "phase neutral check",
+          "earth test"
+        ],
+        "synonyms_ta": [
+          "மல்டிமீட்டர் சோதனை"
+        ]
+      }
+    ]
+  },
+  "training": {
+    "providers": [
+      {
+        "name": "Thoothukudi Electrical Workshop Lab (ILLUSTRATIVE)",
+        "location": "Thoothukudi, Tamil Nadu",
+        "region": "Tamil Nadu",
+        "active": true,
+        "is_illustrative": true
+      }
+    ],
+    "modules": [
+      {
+        "code": "ELEC-SAFE-101-ILLUST",
+        "title": "Safe Isolation, Lockout & Voltage Testing (ILLUSTRATIVE)",
+        "description": "Hands-on drill covering MCB lockout, prove-test-prove voltage testing, and insulated PPE checks.",
+        "duration_hours": 16,
+        "mode": "CLASSROOM",
+        "languages": ["en", "ta"],
+        "provider_name": "Thoothukudi Electrical Workshop Lab (ILLUSTRATIVE)",
+        "location": "Thoothukudi, Tamil Nadu",
+        "active": true,
+        "is_illustrative": true
+      },
+      {
+        "code": "ELEC-TERM-102-ILLUST",
+        "title": "Domestic Cable Stripping & MCB Termination (ILLUSTRATIVE)",
+        "description": "Guided practice for copper strand preparation, lug crimping, conduit marking, and switchboard wiring.",
+        "duration_hours": 24,
+        "mode": "BLENDED",
+        "languages": ["en", "ta"],
+        "provider_name": "Thoothukudi Electrical Workshop Lab (ILLUSTRATIVE)",
+        "location": "Thoothukudi, Tamil Nadu",
+        "prerequisite_module_codes": ["ELEC-SAFE-101-ILLUST"],
+        "active": true,
+        "is_illustrative": true
+      }
+    ],
+    "mappings": [
+      {
+        "nos_code": "NOS-ELEC-01-ILLUST",
+        "criterion_code": "PC-ELEC-01",
+        "module_code": "ELEC-SAFE-101-ILLUST",
+        "relevance_weight": 5,
+        "note": "Primary safe isolation drill"
+      },
+      {
+        "nos_code": "NOS-ELEC-01-ILLUST",
+        "criterion_code": "PC-ELEC-02",
+        "module_code": "ELEC-SAFE-101-ILLUST",
+        "relevance_weight": 5,
+        "note": "Mandatory PPE workshop"
+      },
+      {
+        "nos_code": "NOS-ELEC-02-ILLUST",
+        "criterion_code": "PC-ELEC-03",
+        "module_code": "ELEC-TERM-102-ILLUST",
+        "relevance_weight": 4,
+        "note": "Cable stripping and termination practice"
+      },
+      {
+        "nos_code": "NOS-ELEC-02-ILLUST",
+        "criterion_code": "PC-ELEC-04",
+        "module_code": "ELEC-TERM-102-ILLUST",
+        "relevance_weight": 3,
+        "note": "Conduit marking & continuity check"
+      }
+    ]
+  }
+}

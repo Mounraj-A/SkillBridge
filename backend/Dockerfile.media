@@ -1,0 +1,23 @@
+FROM python:3.11-slim
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    TMPDIR=/tmp
+
+WORKDIR /app
+
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends ffmpeg fonts-dejavu-core \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY requirements-media.txt .
+RUN pip install --no-cache-dir -r requirements-media.txt
+
+COPY . .
+
+RUN useradd --create-home --uid 10001 --shell /usr/sbin/nologin skillbridge \
+    && chown -R skillbridge:skillbridge /app
+
+USER skillbridge
+
+CMD ["celery", "-A", "app.workers.celery_app", "worker", "-Q", "media", "--loglevel=info", "--concurrency=1"]

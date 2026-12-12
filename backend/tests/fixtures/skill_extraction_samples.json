@@ -1,0 +1,65 @@
+{
+  "note": "ILLUSTRATIVE English and Tamil tailoring descriptions for skill extraction tests and evaluation.",
+  "samples": [
+    {
+      "id": "en-1",
+      "language": "en",
+      "text": "I take body measurements with a measuring tape, mark patterns with chalk, and cut blouse pieces cleanly.",
+      "expected_skills": [
+        "Fabric measurement",
+        "Pattern drafting",
+        "Fabric cutting"
+      ]
+    },
+    {
+      "id": "en-2",
+      "language": "en",
+      "text": "I operate a sewing machine every day for blouse stitching, overlocking seams, and attaching buttons and zippers.",
+      "expected_skills": [
+        "Sewing machine operation",
+        "Basic stitching",
+        "Overlocking and seam finishing",
+        "Buttonhole and fastener attachment"
+      ]
+    },
+    {
+      "id": "en-3",
+      "language": "en",
+      "text": "Before starting work I oil the sewing machine, replace bent needles, and check the finger guard for workplace safety.",
+      "expected_skills": [
+        "Sewing machine maintenance",
+        "Workplace safety"
+      ]
+    },
+    {
+      "id": "ta-1",
+      "language": "ta",
+      "text": "நான் டேப் கொண்டு உடல் அளவு எடுப்பேன், துணி வெட்டி நேர் தையல் மூலம் பிளவுஸ் தைப்பேன்.",
+      "expected_skills": [
+        "Fabric measurement",
+        "Fabric cutting",
+        "Basic stitching"
+      ]
+    },
+    {
+      "id": "ta-2",
+      "language": "ta",
+      "text": "தையல் மெஷின் இயக்க எனக்கு தெரியும். பாபின் சுற்றுவது, ஓவர்லாக் போடுவது மற்றும் ஹூக் தைத்தல் செய்வேன்.",
+      "expected_skills": [
+        "Sewing machine operation",
+        "Overlocking and seam finishing",
+        "Buttonhole and fastener attachment"
+      ]
+    },
+    {
+      "id": "ta-3",
+      "language": "ta",
+      "text": "வேலை முடிந்ததும் ஆடைக்கு இஸ்திரி போடுதல் மற்றும் ஹெம்மிங் செய்வேன், இயந்திரத்திற்கு எண்ணெய் இடுதல் பார்ப்பேன்.",
+      "expected_skills": [
+        "Ironing and pressing",
+        "Hand embroidery and hemming",
+        "Sewing machine maintenance"
+      ]
+    }
+  ]
+}
